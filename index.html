@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CustodyBot — Support &amp; Privacy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #111111;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --accent: #111111;
+      --danger: #c92a2a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      font-weight: 800;
+    }
+
+    .tagline {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 20px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .btn:hover { opacity: 0.88; }
+
+    .faq-q {
+      font-weight: 600;
+      margin-top: 14px;
+    }
+
+    .faq-q:first-of-type { margin-top: 0; }
+
+    .faq-a {
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .hotline {
+      color: var(--danger);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>CUSTODYBOT</h1>
+      <p class="tagline">Your communication. Your documentation.</p>
+    </header>
+
+    <section class="card" id="support">
+      <h2>Support &amp; Contact</h2>
+      <p>
+        Need help with CustodyBot, found a bug, or noticed an outdated court form link?
+        Reach out and we&rsquo;ll get back to you as soon as possible.
+      </p>
+      <p>
+        <a class="btn" href="mailto:YOUR_EMAIL@EXAMPLE.COM?subject=CustodyBot%20Support">Email Support</a>
+      </p>
+      <p class="muted" style="margin-top: 12px;">
+        Direct email: <a href="mailto:YOUR_EMAIL@EXAMPLE.COM">YOUR_EMAIL@EXAMPLE.COM</a><br />
+        Supported devices: iPhone running iOS 26.0 or later (Apple Intelligence required for on-device AI features).
+      </p>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Frequently Asked Questions</h2>
+
+      <p class="faq-q">Why does an AI feature say Apple Intelligence is unavailable?</p>
+      <p class="faq-a">
+        CustodyBot runs all AI features 100% on-device using Apple&rsquo;s FoundationModels framework.
+        Make sure your iPhone supports Apple Intelligence (iPhone 15 Pro or newer) and that Apple Intelligence
+        is enabled in <strong>Settings &rarr; Apple Intelligence &amp; Siri</strong>.
+      </p>
+
+      <p class="faq-q">Is my data uploaded to a cloud server?</p>
+      <p class="faq-a">
+        No. Your cases, messages, notes, custody orders, and chat history stay stored locally on your iPhone.
+        CustodyBot requires no account, no login, and no external backend.
+      </p>
+
+      <p class="faq-q">Does CustodyBot give legal advice?</p>
+      <p class="faq-a">
+        No. CustodyBot is an educational and organizational tool. Court form guides and resource links point
+        to official government and nonprofit websites. Always verify local rules, deadlines, and required
+        forms with your court clerk or a licensed family-law attorney.
+      </p>
+
+      <p class="faq-q">How do I delete my data?</p>
+      <p class="faq-a">
+        Delete individual cases inside the app, or delete CustodyBot from your iPhone to remove all locally stored data.
+      </p>
+    </section>
+
+    <section class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="muted">Effective date: December 29, 2026</p>
+      <ul>
+        <li><strong>No Data Collected:</strong> CustodyBot does not collect, sell, rent, or transmit your personal data to external servers.</li>
+        <li><strong>On-Device Processing:</strong> Message suggestions, rewrites, and case-chat features run locally on your device via Apple Intelligence (<code>FoundationModels</code>).</li>
+        <li><strong>Camera Access:</strong> Camera permission is used solely so you can scan custody orders and case documents directly onto your device.</li>
+        <li><strong>External Links:</strong> Court Forms and Resources include links to official government portals, nonprofit directories, and Apple Maps. Those third-party websites are governed by their own privacy policies.</li>
+        <li><strong>Tracking &amp; Analytics:</strong> CustodyBot contains no ads, no third-party analytics SDKs, and no cross-app tracking.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="safety">
+      <h2>Immediate Safety Resources</h2>
+      <p>
+        If a child or adult is in immediate danger, call <strong>911</strong>.
+      </p>
+      <ul>
+        <li><strong>Childhelp National Child Abuse Hotline:</strong> <a class="hotline" href="tel:18004224453">1-800-422-4453</a> (24/7)</li>
+        <li><strong>National Domestic Violence Hotline:</strong> <a class="hotline" href="tel:18007997233">1-800-799-7233</a> (24/7)</li>
+        <li><strong>988 Suicide &amp; Crisis Lifeline:</strong> <a class="hotline" href="tel:988">988</a> (24/7)</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 CustodyBot &middot; Educational &amp; organizational tool, not legal advice.
+    </footer>
+  </main>
+</body>
+</html>
